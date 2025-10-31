@@ -1,0 +1,121 @@
+.ipfs-upload-container {
+  margin-bottom: 2rem;
+}
+
+.upload-area {
+  border: 2px dashed rgba(100, 255, 218, 0.3);
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  background: rgba(10, 15, 30, 0.5);
+  position: relative;
+  cursor: pointer;
+}
+
+.upload-area:hover {
+  border-color: #64ffda;
+  background: rgba(100, 255, 218, 0.05);
+}
+
+.upload-area.uploading {
+  border-color: #00bcd4;
+  background: rgba(0, 188, 212, 0.05);
+}
+
+.file-input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.upload-content {
+  pointer-events: none;
+}
+
+.upload-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.upload-text {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #64ffda;
+}
+
+.upload-subtext {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(45deg, #64ffda, #00bcd4);
+  transition: width 0.3s ease;
+  border-radius: 3px;
+}
+
+.progress-text {
+  font-size: 0.9rem;
+  color: #64ffda;
+}
+
+.file-info {
+  background: rgba(26, 31, 58, 0.8);
+  border: 1px solid rgba(100, 255, 218, 0.2);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.file-info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.file-name {
+  font-weight: bold;
+  color: #64ffda;
+  word-break: break-all;
+}
+
+.file-size {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.compressed-badge {
+  color: #4caf50;
+  font-size: 0.8rem;
+}
+
+.file-type {
+  color: #aaa;
+  font-size: 0.8rem;
+  font-family: monospace;
+}
+
+.storage-info {
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.storage-info small {
+  color: #666;
+}

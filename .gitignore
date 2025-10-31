@@ -1,0 +1,27 @@
+# Ignore node_modules folders everywhere
+node_modules/
+client/node_modules/
+
+# Ignore lock files (optional but recommended)
+package-lock.json
+client/package-lock.json
+
+# Ignore environment/config files (sensitive)
+.env
+.env.*
+
+# Ignore build or dist folders (auto-generated)
+build/
+dist/
+client/build/
+client/dist/
+
+# Ignore system/editor junk files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ignore logs
+*.log
+logs/

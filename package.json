@@ -1,0 +1,21 @@
+{
+  "name": "medical-data-storage",
+  "version": "1.0.0",
+  "description": "Blockchain-based Medical Data Storage System",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cd client && npm start",
+    "test": "truffle test",
+    "compile": "truffle compile",
+    "migrate": "truffle migrate"
+  },
+  "dependencies": {
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "axios": "^1.12.2",
+    "web3": "^4.2.0"
+  },
+  "devDependencies": {
+    "@truffle/contract": "^4.6.31",
+    "truffle": "^5.11.5"
+  }
+}
